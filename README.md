@@ -1,6 +1,6 @@
 # Hi there, I'm Hvllvix
 
-Bachelor's degree holder in data science and intelligent systems with a focus on deterministic algorithms and deep learning architectures. Open to work, collaborations, and connecting with interesting people.
+Master's student in Data engineering and Artificial intelligence with a focus on deterministic algorithms and deep learning architectures. Open to work, collaborations, and connecting with interesting people.
 
 ---
 
