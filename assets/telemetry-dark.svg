@@ -56,56 +56,56 @@
     
   <g>
     <text x="24" y="32" class="mono t-title">LIVE TELEMETRY / GITHUB SIGNALS</text>
-    <text x="430" y="32" class="mono t-sub num" fill="#6E7B8A">SYNCED 2026-03-17 00:00 UTC  //  HASH C2BA4B9E</text>
+    <text x="430" y="32" class="mono t-sub num" fill="#6E7B8A">SYNCED 2026-12-26 22:45 UTC  //  HASH 7F2A1396</text>
     
     <g>
       <path d="M 32.00 44.00 L 160.00 44.00 L 168.00 52.00 L 168.00 110.00 L 160.00 118.00 L 32.00 118.00 L 24.00 110.00 L 24.00 52.00 Z" fill="#111926" stroke="#2A3645" stroke-width="1"/>
       <rect x="34.0" y="54.0" width="22" height="2" fill="#F4583E" opacity="0.9"/>
       <text x="36.0" y="72.0" class="mono t-label">COMMITS</text>
-      <text x="36.0" y="98.0" class="mono t-value num">1,247</text>
+      <text x="36.0" y="98.0" class="mono t-value num">169</text>
       <text x="36.0" y="112.0" class="mono t-sub">TOTAL SIGNAL</text>
     </g>
     <g>
       <path d="M 186.00 44.00 L 314.00 44.00 L 322.00 52.00 L 322.00 110.00 L 314.00 118.00 L 186.00 118.00 L 178.00 110.00 L 178.00 52.00 Z" fill="#111926" stroke="#2A3645" stroke-width="1"/>
       <rect x="188.0" y="54.0" width="22" height="2" fill="#4A5B70" opacity="0.9"/>
       <text x="190.0" y="72.0" class="mono t-label">STREAK</text>
-      <text x="190.0" y="98.0" class="mono t-value num">17D</text>
-      <text x="190.0" y="112.0" class="mono t-sub">LONGEST 64D</text>
+      <text x="190.0" y="98.0" class="mono t-value num">1D</text>
+      <text x="190.0" y="112.0" class="mono t-sub">LONGEST 7D</text>
     </g>
     <g>
       <path d="M 340.00 44.00 L 468.00 44.00 L 476.00 52.00 L 476.00 110.00 L 468.00 118.00 L 340.00 118.00 L 332.00 110.00 L 332.00 52.00 Z" fill="#111926" stroke="#2A3645" stroke-width="1"/>
       <rect x="342.0" y="54.0" width="22" height="2" fill="#38BDF8" opacity="0.9"/>
       <text x="344.0" y="72.0" class="mono t-label">PRS / REV</text>
-      <text x="344.0" y="98.0" class="mono t-value num">38/19</text>
+      <text x="344.0" y="98.0" class="mono t-value num">3/0</text>
       <text x="344.0" y="112.0" class="mono t-sub">MERGE DISCIPLINE</text>
     </g>
     <g>
       <path d="M 494.00 44.00 L 622.00 44.00 L 630.00 52.00 L 630.00 110.00 L 622.00 118.00 L 494.00 118.00 L 486.00 110.00 L 486.00 52.00 Z" fill="#111926" stroke="#2A3645" stroke-width="1"/>
       <rect x="496.0" y="54.0" width="22" height="2" fill="#4A5B70" opacity="0.9"/>
       <text x="498.0" y="72.0" class="mono t-label">ISSUES</text>
-      <text x="498.0" y="98.0" class="mono t-value num">24</text>
+      <text x="498.0" y="98.0" class="mono t-value num">0</text>
       <text x="498.0" y="112.0" class="mono t-sub">TRACKED NODES</text>
     </g>
     <g>
       <path d="M 648.00 44.00 L 776.00 44.00 L 784.00 52.00 L 784.00 110.00 L 776.00 118.00 L 648.00 118.00 L 640.00 110.00 L 640.00 52.00 Z" fill="#111926" stroke="#2A3645" stroke-width="1"/>
       <rect x="650.0" y="54.0" width="22" height="2" fill="#4A5B70" opacity="0.9"/>
       <text x="652.0" y="72.0" class="mono t-label">STARS</text>
-      <text x="652.0" y="98.0" class="mono t-value num">57</text>
+      <text x="652.0" y="98.0" class="mono t-value num">5</text>
       <text x="652.0" y="112.0" class="mono t-sub">REPO SIGNAL</text>
     </g>
 
     <!-- activity sparkline -->
     <path d="M 818.00 44.00 L 1168.00 44.00 L 1176.00 52.00 L 1176.00 110.00 L 1168.00 118.00 L 818.00 118.00 L 810.00 110.00 L 810.00 52.00 Z" fill="#111926" stroke="#2A3645" stroke-width="1"/>
     <text x="826" y="62" class="mono t-label">30-DAY COMMIT CADENCE</text>
-    <text x="1106" y="62" class="mono t-sub num" fill="#9AA7B5">PEAK 7</text>
+    <text x="1106" y="62" class="mono t-sub num" fill="#9AA7B5">PEAK 18</text>
     <line x1="826" y1="68.0" x2="1076" y2="68.0" stroke="#2A3645" stroke-width="0.6" opacity="0.6"/><line x1="826" y1="79.3" x2="1076" y2="79.3" stroke="#2A3645" stroke-width="0.6" opacity="0.6"/><line x1="826" y1="90.7" x2="1076" y2="90.7" stroke="#2A3645" stroke-width="0.6" opacity="0.6"/><line x1="826" y1="102.0" x2="1076" y2="102.0" stroke="#2A3645" stroke-width="0.6" opacity="0.6"/>
-    <polygon points="826.0,92.3 834.6,102.0 843.2,82.6 851.9,97.1 860.5,87.4 869.1,77.7 877.7,92.3 886.3,102.0 895.0,97.1 903.6,72.9 912.2,87.4 920.8,82.6 929.4,92.3 938.1,68.0 946.7,97.1 955.3,102.0 963.9,87.4 972.6,77.7 981.2,82.6 989.8,92.3 998.4,72.9 1007.0,87.4 1015.7,97.1 1024.3,82.6 1032.9,77.7 1041.5,92.3 1050.1,87.4 1058.8,72.9 1067.4,82.6 1076.0,77.7 1076.0,102.0 826.0,102.0" fill="#F4583E" opacity="0.08"/>
-    <polyline points="826.0,92.3 834.6,102.0 843.2,82.6 851.9,97.1 860.5,87.4 869.1,77.7 877.7,92.3 886.3,102.0 895.0,97.1 903.6,72.9 912.2,87.4 920.8,82.6 929.4,92.3 938.1,68.0 946.7,97.1 955.3,102.0 963.9,87.4 972.6,77.7 981.2,82.6 989.8,92.3 998.4,72.9 1007.0,87.4 1015.7,97.1 1024.3,82.6 1032.9,77.7 1041.5,92.3 1050.1,87.4 1058.8,72.9 1067.4,82.6 1076.0,77.7" fill="none" stroke="#F4583E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-    <rect x="827.0" y="105.1" width="6.3" height="2.9" fill="#38BDF8" opacity="0.25"/><rect x="835.3" y="107.0" width="6.3" height="1.0" fill="#38BDF8" opacity="0.25"/><rect x="843.7" y="102.3" width="6.3" height="5.7" fill="#38BDF8" opacity="0.25"/><rect x="852.0" y="106.6" width="6.3" height="1.4" fill="#38BDF8" opacity="0.25"/><rect x="860.3" y="103.7" width="6.3" height="4.3" fill="#38BDF8" opacity="0.25"/><rect x="868.7" y="100.9" width="6.3" height="7.1" fill="#38BDF8" opacity="0.25"/><rect x="877.0" y="105.1" width="6.3" height="2.9" fill="#38BDF8" opacity="0.25"/><rect x="885.3" y="107.0" width="6.3" height="1.0" fill="#38BDF8" opacity="0.25"/><rect x="893.7" y="106.6" width="6.3" height="1.4" fill="#38BDF8" opacity="0.25"/><rect x="902.0" y="99.4" width="6.3" height="8.6" fill="#38BDF8" opacity="0.25"/><rect x="910.3" y="103.7" width="6.3" height="4.3" fill="#38BDF8" opacity="0.25"/><rect x="918.7" y="102.3" width="6.3" height="5.7" fill="#38BDF8" opacity="0.25"/><rect x="927.0" y="105.1" width="6.3" height="2.9" fill="#38BDF8" opacity="0.25"/><rect x="935.3" y="98.0" width="6.3" height="10.0" fill="#38BDF8" opacity="0.25"/><rect x="943.7" y="106.6" width="6.3" height="1.4" fill="#38BDF8" opacity="0.25"/><rect x="952.0" y="107.0" width="6.3" height="1.0" fill="#38BDF8" opacity="0.25"/><rect x="960.3" y="103.7" width="6.3" height="4.3" fill="#38BDF8" opacity="0.25"/><rect x="968.7" y="100.9" width="6.3" height="7.1" fill="#38BDF8" opacity="0.25"/><rect x="977.0" y="102.3" width="6.3" height="5.7" fill="#38BDF8" opacity="0.25"/><rect x="985.3" y="105.1" width="6.3" height="2.9" fill="#38BDF8" opacity="0.25"/><rect x="993.7" y="99.4" width="6.3" height="8.6" fill="#38BDF8" opacity="0.25"/><rect x="1002.0" y="103.7" width="6.3" height="4.3" fill="#38BDF8" opacity="0.25"/><rect x="1010.3" y="106.6" width="6.3" height="1.4" fill="#38BDF8" opacity="0.25"/><rect x="1018.7" y="102.3" width="6.3" height="5.7" fill="#38BDF8" opacity="0.25"/><rect x="1027.0" y="100.9" width="6.3" height="7.1" fill="#38BDF8" opacity="0.25"/><rect x="1035.3" y="105.1" width="6.3" height="2.9" fill="#38BDF8" opacity="0.25"/><rect x="1043.7" y="103.7" width="6.3" height="4.3" fill="#38BDF8" opacity="0.25"/><rect x="1052.0" y="99.4" width="6.3" height="8.6" fill="#38BDF8" opacity="0.25"/><rect x="1060.3" y="102.3" width="6.3" height="5.7" fill="#38BDF8" opacity="0.25"/><rect x="1068.7" y="100.9" width="6.3" height="7.1" fill="#38BDF8" opacity="0.25"/>
-    <circle cx="1076.0" cy="77.7" r="2.5" fill="#F4583E">
+    <polygon points="826.0,102.0 834.6,102.0 843.2,100.1 851.9,102.0 860.5,102.0 869.1,102.0 877.7,100.1 886.3,100.1 895.0,98.2 903.6,98.2 912.2,92.6 920.8,96.3 929.4,68.0 938.1,102.0 946.7,96.3 955.3,102.0 963.9,98.2 972.6,96.3 981.2,100.1 989.8,102.0 998.4,90.7 1007.0,73.7 1015.7,86.9 1024.3,94.4 1032.9,102.0 1041.5,102.0 1050.1,102.0 1058.8,102.0 1067.4,102.0 1076.0,100.1 1076.0,102.0 826.0,102.0" fill="#F4583E" opacity="0.08"/>
+    <polyline points="826.0,102.0 834.6,102.0 843.2,100.1 851.9,102.0 860.5,102.0 869.1,102.0 877.7,100.1 886.3,100.1 895.0,98.2 903.6,98.2 912.2,92.6 920.8,96.3 929.4,68.0 938.1,102.0 946.7,96.3 955.3,102.0 963.9,98.2 972.6,96.3 981.2,100.1 989.8,102.0 998.4,90.7 1007.0,73.7 1015.7,86.9 1024.3,94.4 1032.9,102.0 1041.5,102.0 1050.1,102.0 1058.8,102.0 1067.4,102.0 1076.0,100.1" fill="none" stroke="#F4583E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="827.0" y="107.0" width="6.3" height="1.0" fill="#38BDF8" opacity="0.25"/><rect x="835.3" y="107.0" width="6.3" height="1.0" fill="#38BDF8" opacity="0.25"/><rect x="843.7" y="107.0" width="6.3" height="1.0" fill="#38BDF8" opacity="0.25"/><rect x="852.0" y="107.0" width="6.3" height="1.0" fill="#38BDF8" opacity="0.25"/><rect x="860.3" y="107.0" width="6.3" height="1.0" fill="#38BDF8" opacity="0.25"/><rect x="868.7" y="107.0" width="6.3" height="1.0" fill="#38BDF8" opacity="0.25"/><rect x="877.0" y="107.0" width="6.3" height="1.0" fill="#38BDF8" opacity="0.25"/><rect x="885.3" y="107.0" width="6.3" height="1.0" fill="#38BDF8" opacity="0.25"/><rect x="893.7" y="106.9" width="6.3" height="1.1" fill="#38BDF8" opacity="0.25"/><rect x="902.0" y="106.9" width="6.3" height="1.1" fill="#38BDF8" opacity="0.25"/><rect x="910.3" y="105.2" width="6.3" height="2.8" fill="#38BDF8" opacity="0.25"/><rect x="918.7" y="106.3" width="6.3" height="1.7" fill="#38BDF8" opacity="0.25"/><rect x="927.0" y="98.0" width="6.3" height="10.0" fill="#38BDF8" opacity="0.25"/><rect x="935.3" y="107.0" width="6.3" height="1.0" fill="#38BDF8" opacity="0.25"/><rect x="943.7" y="106.3" width="6.3" height="1.7" fill="#38BDF8" opacity="0.25"/><rect x="952.0" y="107.0" width="6.3" height="1.0" fill="#38BDF8" opacity="0.25"/><rect x="960.3" y="106.9" width="6.3" height="1.1" fill="#38BDF8" opacity="0.25"/><rect x="968.7" y="106.3" width="6.3" height="1.7" fill="#38BDF8" opacity="0.25"/><rect x="977.0" y="107.0" width="6.3" height="1.0" fill="#38BDF8" opacity="0.25"/><rect x="985.3" y="107.0" width="6.3" height="1.0" fill="#38BDF8" opacity="0.25"/><rect x="993.7" y="104.7" width="6.3" height="3.3" fill="#38BDF8" opacity="0.25"/><rect x="1002.0" y="99.7" width="6.3" height="8.3" fill="#38BDF8" opacity="0.25"/><rect x="1010.3" y="103.6" width="6.3" height="4.4" fill="#38BDF8" opacity="0.25"/><rect x="1018.7" y="105.8" width="6.3" height="2.2" fill="#38BDF8" opacity="0.25"/><rect x="1027.0" y="107.0" width="6.3" height="1.0" fill="#38BDF8" opacity="0.25"/><rect x="1035.3" y="107.0" width="6.3" height="1.0" fill="#38BDF8" opacity="0.25"/><rect x="1043.7" y="107.0" width="6.3" height="1.0" fill="#38BDF8" opacity="0.25"/><rect x="1052.0" y="107.0" width="6.3" height="1.0" fill="#38BDF8" opacity="0.25"/><rect x="1060.3" y="107.0" width="6.3" height="1.0" fill="#38BDF8" opacity="0.25"/><rect x="1068.7" y="107.0" width="6.3" height="1.0" fill="#38BDF8" opacity="0.25"/>
+    <circle cx="1076.0" cy="100.1" r="2.5" fill="#F4583E">
       <animate attributeName="r" values="2.5;4;2.5" dur="1.8s" repeatCount="indefinite"/>
     </circle>
-    <text x="1086" y="78" class="mono t-sub num" fill="#E6EDF3">5</text>
+    <text x="1086" y="78" class="mono t-sub num" fill="#E6EDF3">1</text>
     <text x="1086" y="90" class="mono t-sub" fill="#6E7B8A">LAST</text>
   </g>
 </svg>
