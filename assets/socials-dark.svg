@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="44" viewBox="0 0 1200 44" role="img" aria-label="Social links">
+  <defs>
+    <style>
+      .mono { font-family: ui-monospace, 'SFMono-Regular', 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+      .s-label { font-size: 10px; fill: #9AA7B5; letter-spacing: 1.4px; }
+      .s-handle { font-size: 10px; fill: #E6EDF3; }
+      .s-arrow { font-size: 10px; fill: #F4583E; }
+    </style>
+  </defs>
+  <rect width="1200" height="44" fill="#0B0F17"/>
+  
+    <a href="https://github.com/Hvllvix" target="_blank" rel="noopener noreferrer">
+      <g class="s-box">
+        <path class="s-frame" d="M 18.00 6.00 L 289.50 6.00 L 297.50 14.00 L 297.50 30.00 L 289.50 38.00 L 18.00 38.00 L 10.00 30.00 L 10.00 14.00 Z" fill="#111926" stroke="#2A3645" stroke-width="1"/>
+        <path d="M 18.00 10.00 L 28.00 10.00 L 32.00 14.00 L 32.00 30.00 L 28.00 34.00 L 18.00 34.00 L 14.00 30.00 L 14.00 14.00 Z" fill="#F4583E" opacity="0.10"/>
+        <text x="22.0" y="28.0" class="mono s-arrow">></text>
+        <text x="42.0" y="28.0" class="mono s-label">GITHUB</text>
+        <text x="130.0" y="28.0" class="mono s-handle num">@Hvllvix</text>
+        <rect x="269.5" y="20.0" width="14" height="2" fill="#F4583E" opacity="0.8"/>
+        <rect x="269.5" y="25.0" width="9" height="2" fill="#4A5B70" opacity="0.7"/>
+      </g>
+    </a>
+    <a href="https://www.linkedin.com/in/hvllvix" target="_blank" rel="noopener noreferrer">
+      <g class="s-box">
+        <path class="s-frame" d="M 315.50 6.00 L 587.00 6.00 L 595.00 14.00 L 595.00 30.00 L 587.00 38.00 L 315.50 38.00 L 307.50 30.00 L 307.50 14.00 Z" fill="#111926" stroke="#2A3645" stroke-width="1"/>
+        <path d="M 315.50 10.00 L 325.50 10.00 L 329.50 14.00 L 329.50 30.00 L 325.50 34.00 L 315.50 34.00 L 311.50 30.00 L 311.50 14.00 Z" fill="#F4583E" opacity="0.10"/>
+        <text x="319.5" y="28.0" class="mono s-arrow">></text>
+        <text x="339.5" y="28.0" class="mono s-label">LINKEDIN</text>
+        <text x="427.5" y="28.0" class="mono s-handle num">/in/hvllvix</text>
+        <rect x="567.0" y="20.0" width="14" height="2" fill="#F4583E" opacity="0.8"/>
+        <rect x="567.0" y="25.0" width="9" height="2" fill="#4A5B70" opacity="0.7"/>
+      </g>
+    </a>
+    <a href="mailto:hvllvix@proton.me" target="_blank" rel="noopener noreferrer">
+      <g class="s-box">
+        <path class="s-frame" d="M 613.00 6.00 L 884.50 6.00 L 892.50 14.00 L 892.50 30.00 L 884.50 38.00 L 613.00 38.00 L 605.00 30.00 L 605.00 14.00 Z" fill="#111926" stroke="#2A3645" stroke-width="1"/>
+        <path d="M 613.00 10.00 L 623.00 10.00 L 627.00 14.00 L 627.00 30.00 L 623.00 34.00 L 613.00 34.00 L 609.00 30.00 L 609.00 14.00 Z" fill="#F4583E" opacity="0.10"/>
+        <text x="617.0" y="28.0" class="mono s-arrow">></text>
+        <text x="637.0" y="28.0" class="mono s-label">EMAIL</text>
+        <text x="725.0" y="28.0" class="mono s-handle num">hvllvix@proton.me</text>
+        <rect x="864.5" y="20.0" width="14" height="2" fill="#F4583E" opacity="0.8"/>
+        <rect x="864.5" y="25.0" width="9" height="2" fill="#4A5B70" opacity="0.7"/>
+      </g>
+    </a>
+    <a href="https://hvllvix.github.io" target="_blank" rel="noopener noreferrer">
+      <g class="s-box">
+        <path class="s-frame" d="M 910.50 6.00 L 1182.00 6.00 L 1190.00 14.00 L 1190.00 30.00 L 1182.00 38.00 L 910.50 38.00 L 902.50 30.00 L 902.50 14.00 Z" fill="#111926" stroke="#2A3645" stroke-width="1"/>
+        <path d="M 910.50 10.00 L 920.50 10.00 L 924.50 14.00 L 924.50 30.00 L 920.50 34.00 L 910.50 34.00 L 906.50 30.00 L 906.50 14.00 Z" fill="#F4583E" opacity="0.10"/>
+        <text x="914.5" y="28.0" class="mono s-arrow">></text>
+        <text x="934.5" y="28.0" class="mono s-label">PORTFOLIO</text>
+        <text x="1022.5" y="28.0" class="mono s-handle num">hvllvix.github.io</text>
+        <rect x="1162.0" y="20.0" width="14" height="2" fill="#F4583E" opacity="0.8"/>
+        <rect x="1162.0" y="25.0" width="9" height="2" fill="#4A5B70" opacity="0.7"/>
+      </g>
+    </a>
+</svg>

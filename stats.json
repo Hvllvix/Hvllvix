@@ -1,0 +1,36 @@
+{
+  "login": "Hvllvix",
+  "name": "Hvllvix",
+  "fetched_at": "2026-03-17T00:00:00Z",
+  "totals": {
+    "commits": 1247,
+    "pull_requests": 38,
+    "issues": 24,
+    "reviews": 19,
+    "stars": 57,
+    "followers": 42,
+    "public_repos": 18,
+    "contributed_repos": 31
+  },
+  "streak": {
+    "current": 17,
+    "longest": 64
+  },
+  "top_languages": [
+    { "name": "Python", "percent": 46.2, "color": "#3572A5" },
+    { "name": "C", "percent": 18.5, "color": "#555555" },
+    { "name": "Java", "percent": 12.1, "color": "#b07219" },
+    { "name": "SQL", "percent": 9.4, "color": "#e38c00" },
+    { "name": "JavaScript", "percent": 7.8, "color": "#f1e05a" },
+    { "name": "HTML/CSS", "percent": 6.0, "color": "#e34c26" }
+  ],
+  "activity": {
+    "last_30_days": [2, 0, 4, 1, 3, 5, 2, 0, 1, 6, 3, 4, 2, 7, 1, 0, 3, 5, 4, 2, 6, 3, 1, 4, 5, 2, 3, 6, 4, 5],
+    "peak_day_commits": 7
+  },
+  "featured_metrics": {
+    "focus": "DETERMINISTIC AI / DATA SYSTEMS",
+    "status": "OPEN TO WORK",
+    "mode": "FIELD-TELEMETRY"
+  }
+}

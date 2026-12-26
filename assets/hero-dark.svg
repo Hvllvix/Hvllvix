@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="152" viewBox="0 0 1200 152" role="img" aria-label="Profile telemetry panel">
+  <defs>
+    <style>
+      .mono { font-family: ui-monospace, 'SFMono-Regular', 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .num { font-variant-numeric: tabular-nums; }
+      .label { letter-spacing: 1.2px; }
+      .title { letter-spacing: 2.2px; }
+      
+      .hero-name { font-size: 30px; font-weight: 700; fill: #E6EDF3; }
+      .hero-role { font-size: 11px; fill: #9AA7B5; }
+      .hero-tag  { font-size: 10px; fill: #6E7B8A; }
+      .hero-meta { font-size: 10px; fill: #9AA7B5; }
+      .hero-accent { fill: #F4583E; }
+      .blink { animation: blink-hero-dark 1s step-end infinite; }
+      @keyframes blink-hero-dark { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    
+    </style>
+    
+    <pattern id="hero-dark-grid" x="0" y="0" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#E6EDF3" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+    <pattern id="hero-dark-micro" x="0" y="0" width="5" height="5" patternUnits="userSpaceOnUse">
+      <path d="M 5 0 L 0 0 0 5" fill="none" stroke="#E6EDF3" stroke-opacity="0.0220" stroke-width="0.5"/>
+    </pattern>
+    <linearGradient id="hero-dark-fade" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F4583E" stop-opacity="0.0"/>
+      <stop offset="50%" stop-color="#F4583E" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#F4583E" stop-opacity="0.0"/>
+    </linearGradient>
+    <clipPath id="hero-dark-clip">
+      <rect x="0" y="0" width="1200" height="152" rx="0"/>
+    </clipPath>
+    
+    <linearGradient id="hero-dark-scan-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    
+  </defs>
+  <rect width="1200" height="152" fill="#0B0F17"/>
+
+  
+    <g clip-path="url(#hero-dark-clip)">
+      <rect x="0" y="0" width="1200" height="152" fill="#0B0F17"/>
+      <rect x="0" y="0" width="1200" height="152" fill="url(#hero-dark-micro)" opacity="0.55"/>
+      <rect x="0" y="0" width="1200" height="152" fill="url(#hero-dark-grid)"/>
+      <path d="M 26.00 10.00 L 1174.00 10.00 L 1190.00 26.00 L 1190.00 126.00 L 1174.00 142.00 L 26.00 142.00 L 10.00 126.00 L 10.00 26.00 Z" fill="#111926" stroke="#2A3645" stroke-width="1"/>
+      <path d="M 26.00 16.00 L 1174.00 16.00 L 1184.00 26.00 L 1184.00 126.00 L 1174.00 136.00 L 26.00 136.00 L 16.00 126.00 L 16.00 26.00 Z" fill="none" stroke="#2A3645" stroke-width="0.8" opacity="0.7"/>
+      <path d="M 28 11 l 8 0 M 28 11 l 0 8" stroke="#F4583E" stroke-width="1" fill="none" opacity="0.8"/><path d="M 1172 11 l -8 0 M 1172 11 l 0 8" stroke="#F4583E" stroke-width="1" fill="none" opacity="0.8"/><path d="M 28 141 l 8 0 M 28 141 l 0 -8" stroke="#F4583E" stroke-width="1" fill="none" opacity="0.8"/><path d="M 1172 141 l -8 0 M 1172 141 l 0 -8" stroke="#F4583E" stroke-width="1" fill="none" opacity="0.8"/>
+      
+    <g opacity="0.55">
+      <path d="M 36 28 h10 M 41 23 v10" stroke="#38BDF8" stroke-width="0.8"/>
+      <path d="M 1154 124 h10 M 1159 119 v10" stroke="#38BDF8" stroke-width="0.8"/>
+    </g>
+    
+    </g>
+    
+  
+    <g clip-path="url(#hero-dark-clip)" opacity="0.035">
+      <rect x="0" y="14" width="1200" height="28" fill="url(#hero-dark-scan-grad)">
+        <animate attributeName="y" values="14;110;14" dur="8s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+    
+
+  <!-- left identity block -->
+  <g transform="translate(34,0)">
+    <text x="0" y="40" class="mono hero-tag label" fill="#F4583E">FIELD TELEMETRY / ITERATOR DOSSIER</text>
+    <text x="0" y="78" class="mono hero-name title">HVLLVIX</text>
+    <rect class="blink" x="132" y="58" width="12" height="22" fill="#F4583E" opacity="0.9"/>
+    <text x="0" y="100" class="mono hero-role label">DATA ENGINEERING + AI / DETERMINISTIC SYSTEMS</text>
+    <text x="0" y="122" class="mono hero-tag">FIELD-TELEMETRY DOSSIER :: LIVE GITHUB SIGNALS</text>
+  </g>
+
+  <!-- vertical divider -->
+  <line x1="730" y1="28" x2="730" y2="124" stroke="#2A3645" stroke-width="1"/>
+  <line x1="730" y1="28" x2="730" y2="48" stroke="#F4583E" stroke-width="1.5"/>
+  <line x1="730" y1="104" x2="730" y2="124" stroke="#F4583E" stroke-width="1.5"/>
+
+  <!-- right telemetry block -->
+  <g>
+    <text x="760" y="32" class="mono hero-tag label" fill="#38BDF8">LIVE TELEMETRY</text>
+    <text x="760" y="48" class="mono hero-tag" fill="#6E7B8A">SYNC</text><text x="818" y="48" class="mono hero-meta num" fill="#E6EDF3">2026-03-17 00:00 UTC</text><text x="760" y="68" class="mono hero-tag" fill="#6E7B8A">HASH</text><text x="818" y="68" class="mono hero-meta num" fill="#E6EDF3">C2BA4B9E</text><text x="760" y="88" class="mono hero-tag" fill="#6E7B8A">MODE</text><text x="818" y="88" class="mono hero-meta num" fill="#E6EDF3">DETERMINISTIC AI / DATA SYST</text><text x="760" y="108" class="mono hero-tag" fill="#6E7B8A">NODE</text><text x="818" y="108" class="mono hero-meta num" fill="#E6EDF3">GITHUB / GRAPHQL+REST</text>
+    <rect x="760" y="126" width="3" height="6" fill="#F4583E" opacity="0.18"/><rect x="774" y="123" width="3" height="9" fill="#4A5B70" opacity="0.30"/><rect x="788" y="120" width="3" height="12" fill="#4A5B70" opacity="0.42"/><rect x="802" y="117" width="3" height="15" fill="#4A5B70" opacity="0.54"/><rect x="816" y="114" width="3" height="18" fill="#4A5B70" opacity="0.18"/><rect x="830" y="126" width="3" height="6" fill="#4A5B70" opacity="0.30"/><rect x="844" y="123" width="3" height="9" fill="#4A5B70" opacity="0.42"/><rect x="858" y="120" width="3" height="12" fill="#F4583E" opacity="0.54"/><rect x="872" y="117" width="3" height="15" fill="#4A5B70" opacity="0.18"/><rect x="886" y="114" width="3" height="18" fill="#4A5B70" opacity="0.30"/><rect x="900" y="126" width="3" height="6" fill="#4A5B70" opacity="0.42"/><rect x="914" y="123" width="3" height="9" fill="#4A5B70" opacity="0.54"/><rect x="928" y="120" width="3" height="12" fill="#4A5B70" opacity="0.18"/><rect x="942" y="117" width="3" height="15" fill="#4A5B70" opacity="0.30"/><rect x="956" y="114" width="3" height="18" fill="#F4583E" opacity="0.42"/><rect x="970" y="126" width="3" height="6" fill="#4A5B70" opacity="0.54"/><rect x="984" y="123" width="3" height="9" fill="#4A5B70" opacity="0.18"/><rect x="998" y="120" width="3" height="12" fill="#4A5B70" opacity="0.30"/><rect x="1012" y="117" width="3" height="15" fill="#4A5B70" opacity="0.42"/><rect x="1026" y="114" width="3" height="18" fill="#4A5B70" opacity="0.54"/><rect x="1040" y="126" width="3" height="6" fill="#4A5B70" opacity="0.18"/><rect x="1054" y="123" width="3" height="9" fill="#F4583E" opacity="0.30"/><rect x="1068" y="120" width="3" height="12" fill="#4A5B70" opacity="0.42"/><rect x="1082" y="117" width="3" height="15" fill="#4A5B70" opacity="0.54"/><rect x="1096" y="114" width="3" height="18" fill="#4A5B70" opacity="0.18"/><rect x="1110" y="126" width="3" height="6" fill="#4A5B70" opacity="0.30"/>
+  </g>
+
+  <!-- status node top-right -->
+  <g transform="translate(990, 28)">
+    <rect x="0" y="0" width="176" height="28" rx="0" fill="none" stroke="#2A3645" stroke-width="1"/>
+    <rect x="1" y="1" width="28" height="26" fill="#F4583E" opacity="0.12"/>
+    
+    <g>
+      <circle cx="15.0" cy="14.0" r="3.5" fill="#3DD68C" opacity="0.25">
+        <animate attributeName="r" values="3.5;8;3.5" dur="2.4s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.25;0;0.25" dur="2.4s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="15.0" cy="14.0" r="2.5" fill="#3DD68C">
+        <animate attributeName="opacity" values="1;0.35;1" dur="1.6s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+    
+    <text x="36" y="18" class="mono hero-meta label" fill="#E6EDF3">OPEN TO WORK</text>
+  </g>
+
+  <!-- bottom micro labels -->
+  <text x="34" y="136" class="mono hero-tag" fill="#6E7B8A">CALLSIGN: HVLLVIX // ITERATOR-01</text>
+  <text x="950" y="136" class="mono hero-tag num" fill="#6E7B8A">BUILD: SVG/SMIL :: GITHUB-SAFE</text>
+
+  <!-- accent sweep -->
+  <rect x="34" y="128" width="420" height="1" fill="url(#hero-dark-fade)" opacity="0.8">
+    <animate attributeName="opacity" values="0.25;0.9;0.25" dur="4s" repeatCount="indefinite"/>
+  </rect>
+</svg>
