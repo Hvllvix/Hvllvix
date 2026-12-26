@@ -47,6 +47,4 @@
   <img alt="End of dossier" src="assets/footer-light.svg" width="100%" />
 </picture>
 
-<sub>Cyberpunk-light dossier system · native SVG/SMIL only · auto-synced by GitHub Actions every 6 hours.</sub>
-
 </div>
