@@ -29,7 +29,7 @@
     <!-- labels -->
     <text x="24" y="48" class="mono f-label">END OF DOSSIER // HVLLVIX</text>
     <text x="530.0" y="48" class="mono f-sig" text-anchor="middle" fill="#7B8695">DETERMINISTIC SYSTEMS / LIVE TELEMETRY</text>
-    <text x="1176" y="48" class="mono f-label" text-anchor="end" fill="#7B8695">SYNC 2026-12-31 13:43 UTC</text>
+    <text x="1176" y="48" class="mono f-label" text-anchor="end" fill="#7B8695">SYNC 2026-12-31 22:59 UTC</text>
 
     <!-- end markers -->
     <rect x="598.0" y="6" width="4" height="8" fill="#E11D48" opacity="0.7"/>
